@@ -1,0 +1,12 @@
+[
+  "SessionID",
+  "StudentLevel",
+  "Discipline",
+  "SessionDate",
+  "SessionLengthMin",
+  "TotalPrompts",
+  "TaskType",
+  "AI_AssistanceLevel",
+  "FinalOutcome",
+  "UsedAgain"
+]

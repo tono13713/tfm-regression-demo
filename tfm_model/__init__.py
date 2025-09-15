@@ -1,0 +1,2 @@
+__version__ = "0.1.0"
+from .pipeline import TFMRegressor, load_artifacts, save_artifacts
